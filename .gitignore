@@ -29,7 +29,7 @@ bin/
 .DS_Store
 
 *.lck
-*.bak_*.idea/
-*.iml
-*.lck
 *.bak_*
+.idea/
+*.iml
+
