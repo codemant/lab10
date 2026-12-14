@@ -21,3 +21,25 @@
 
 ## Результат выполнения
 ![](screenshots/run.png)
+
+## Диаграммы
+
+### Диаграмма классов (исходная модель)
+
+![](model/class-diagram-initial.png)
+
+### Диаграмма классов (обратный инжиниринг)
+
+![](model/class-diagram-reverse.png)
+
+### Диаграмма прецедентов
+
+![](model/usecase-diagram.png)
+
+### Диаграмма последовательностей
+
+![](model/sequence-diagram.png)
+
+### Диаграмма активностей
+
+![](model/activity-diagram.png)

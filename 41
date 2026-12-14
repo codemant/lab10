@@ -1,0 +1,37 @@
+[33mcommit e61f6e58ad378bb54c2e8d436e8cd548e1be91e6[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: mant <krzivan@yandex.ru>
+Date:   Mon Dec 14 02:13:29 2026 +0300
+
+    2
+
+ .gitignore                      |   6 [32m+++[m[31m---[m
+ model/class-diagram-reverse.png | Bin [31m339848[m -> [32m452028[m bytes
+ 2 files changed, 3 insertions(+), 3 deletions(-)
+
+[33mcommit 6defaf8d3f8bc901fd7676db8829414b6c7721a6[m
+Author: mant <krzivan@yandex.ru>
+Date:   Mon Dec 14 01:11:00 2026 +0300
+
+    1Ð
+
+ .gitignore                      |  35 [32m++++++++++++++++++++[m
+ README.md                       |  23 [32m+++++++++++++[m
+ model/University System.vpp     | Bin [31m0[m -> [32m1232896[m bytes
+ model/activity-diagram.png      | Bin [31m0[m -> [32m93341[m bytes
+ model/class-diagram-initial.png | Bin [31m0[m -> [32m248543[m bytes
+ model/class-diagram-reverse.png | Bin [31m0[m -> [32m339848[m bytes
+ model/sequence-diagram.png      | Bin [31m0[m -> [32m67916[m bytes
+ model/usecase-diagram.png       | Bin [31m0[m -> [32m129367[m bytes
+ screenshots/run.png             | Bin [31m0[m -> [32m104769[m bytes
+ src/AdministrativeEmployee.java |   7 [32m++++[m
+ src/Course.java                 |  38 [32m+++++++++++++++++++++[m
+ src/Employee.java               |  37 [32m+++++++++++++++++++++[m
+ src/Faculty.java                |  39 [32m++++++++++++++++++++++[m
+ src/Institute.java              |  33 [32m+++++++++++++++++++[m
+ src/Lecturer.java               |  25 [32m++++++++++++++[m
+ src/Main.java                   |  71 [32m++++++++++++++++++++++++++++++++++++++++[m
+ src/Participation.java          |  29 [32m++++++++++++++++[m
+ src/Project.java                |  38 [32m+++++++++++++++++++++[m
+ src/ResearchAssociate.java      |  43 [32m++++++++++++++++++++++++[m
+ src/University.java             |  34 [32m+++++++++++++++++++[m
+ 20 files changed, 452 insertions(+)
